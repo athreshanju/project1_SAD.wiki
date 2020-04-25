@@ -1,0 +1,5 @@
+* Search feature-- *
+
+**Front end --** After user log in with his credentials he will be able to search a book in the search bar , he can search a book by its title or author or ISBN number or year of the book . With the any of the above mentioned search the book details will be shown. Users can also do partial search with any of these then all the book details which matches with that search will be shown . If user doesn't search for a book and unknowingly if he hits the search button then he will be shown an error message. If user search goes to other than books also he will be shown an error message. Also, user has an option to go to book details page link to view the detailed book information.
+
+**Server side --** In server side we get the request from the user which he entered in the search box. Query is used to return the book details of the searched book , filter is used to filter the searched book and or is used for selecting either title or author or ISBN number or year and like is used for matching with the partial search.  

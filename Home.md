@@ -5,5 +5,5 @@ This project is all about a book review website. Users who visits this website h
 Now we will explain about individual features in our website:
 
 *[search](https://github.com/athreshanju/project1_SAD/wiki/Search)
-* Book page[Review-Submission](https://github.com/athreshanju/project1_SAD/wiki/Review-Submission)
-* Book reviews
+*[Review-Submission](https://github.com/athreshanju/project1_SAD/wiki/Review-Submission)
+* Book page
